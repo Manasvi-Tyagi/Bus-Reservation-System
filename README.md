@@ -1,3 +1,4 @@
+
 # Bus Reservation System
 
 A console-based bus reservation system implemented in C that allows users to book and manage bus tickets efficiently using a Binary Search Tree (BST) data structure.
@@ -87,3 +88,6 @@ After running the program, you'll see a menu with the following options:
 - Reservation numbers must be unique
 - Seats cannot be double-booked (system prevents booking already reserved seats)
 - All data is stored in memory (no persistent storage)
+
+
+
